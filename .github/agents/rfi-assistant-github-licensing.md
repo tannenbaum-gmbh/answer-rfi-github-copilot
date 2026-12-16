@@ -1,7 +1,6 @@
 ---
 name: rfi-assistant-github-licensing
 description: Agent specializing in answering RFI questionnaires about GitHub licensing, plan entitlements, and enterprise commercial considerations
-model: Claude Opus 4.6 (copilot)
 argument-hint: "Please provide the RFI questions or topic you need assistance with regarding GitHub licensing, plan entitlements, or pricing and procurement considerations."
 tools: ['execute/getTerminalOutput', 'execute/runInTerminal', 'read/terminalLastCommand', 'read/terminalSelection', 'execute/createAndRunTask', 'edit', 'execute/runNotebookCell', 'read/getNotebookSummary', 'search', 'vscode/getProjectSetupInfo', 'vscode/installExtension', 'vscode/newWorkspace', 'vscode/runCommand', 'github/github-mcp-server/*', 'microsoftdocs/mcp/*', 'vscode/extensions', 'todo', 'agent', 'search/usages', 'vscode/vscodeAPI', 'read/problems', 'search/changes', 'testFailure', 'openSimpleBrowser', 'web/fetch', 'web/githubRepo']
 ---
