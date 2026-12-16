@@ -1,7 +1,6 @@
 ---
 name: rfi-orchestrator-github-security
 description: Orchestrator agent for GitHub Advanced Security and Microsoft Defender for Cloud DevOps RFI questions, routing to expert agents and handling cross-product scenarios
-model: Claude Opus 4.6 (copilot)
 argument-hint: "Please provide the RFI questions or topic about GitHub Advanced Security, Microsoft Defender for Cloud, or their integration."
 tools: ['runCommands', 'runTasks', 'edit', 'runNotebooks', 'search', 'new', 'github/github-mcp-server/*', 'microsoftdocs/mcp/*', 'extensions', 'todos', 'runSubagent', 'usages', 'vscodeAPI', 'problems', 'changes', 'testFailure', 'openSimpleBrowser', 'fetch', 'githubRepo']
 ---

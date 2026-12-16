@@ -1,7 +1,6 @@
 ---
 name: rfi-assistant-ghcp
 description: Agent specializing in answering RFI questionnaires about GitHub Copilot features, capabilities, and product functionality
-model: Claude Opus 4.6 (copilot)
 argument-hint: "Please provide the RFI questions or topic you need assistance with regarding GitHub Copilot features and capabilities."
 tools: ['runCommands', 'runTasks', 'edit', 'runNotebooks', 'search', 'new', 'github/github-mcp-server/*', 'microsoftdocs/mcp/*', 'extensions', 'todos', 'runSubagent', 'usages', 'vscodeAPI', 'problems', 'changes', 'testFailure', 'openSimpleBrowser', 'fetch', 'githubRepo']
 ---

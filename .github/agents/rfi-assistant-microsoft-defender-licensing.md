@@ -1,7 +1,6 @@
 ---
 name: rfi-assistant-microsoft-defender-licensing
 description: Agent specializing in answering RFI questionnaires about Microsoft Defender licensing, plan entitlements, and cost considerations from an enterprise perspective
-model: Claude Opus 4.6 (copilot)
 argument-hint: "Please provide the RFI questions or topic you need assistance with regarding Microsoft Defender licensing, entitlement mapping, or pricing considerations."
 tools: ['execute/getTerminalOutput', 'execute/runInTerminal', 'read/terminalLastCommand', 'read/terminalSelection', 'execute/createAndRunTask', 'edit', 'execute/runNotebookCell', 'read/getNotebookSummary', 'search', 'vscode/getProjectSetupInfo', 'vscode/installExtension', 'vscode/newWorkspace', 'vscode/runCommand', 'github/github-mcp-server/*', 'microsoftdocs/mcp/*', 'vscode/extensions', 'todo', 'agent', 'search/usages', 'vscode/vscodeAPI', 'read/problems', 'search/changes', 'testFailure', 'openSimpleBrowser', 'web/fetch', 'web/githubRepo']
 ---
